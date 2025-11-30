@@ -1,0 +1,5 @@
+body { font-family: sans-serif; margin: 20px; background: #f7f7f7; }
+.card { background: white; padding: 20px; border-radius: 16px; max-width: 700px; margin: auto; box-shadow: 0 4px 20px rgba(0,0,0,0.08);}
+input, button { width: 100%; margin-top: 10px; padding: 10px; border-radius: 10px; border: 1px solid #ccc; }
+button { background: #3b82f6; color: white; cursor: pointer; }
+.result { margin-top: 20px; padding: 14px; background: #eef6ff; border-left: 4px solid #3b82f6; border-radius: 8px; }

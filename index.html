@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Football Over Analyzer</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="card">
+    <h2>🔍 วิเคราะห์ฟุตบอล – แต้มสูง (Over/Under)</h2>
+
+    <label>Expected Goals ทีมเหย้า (λ Home)</label>
+    <input id="lambdaHome" type="number" value="1.4" step="0.01" />
+
+    <label>Expected Goals ทีมเยือน (λ Away)</label>
+    <input id="lambdaAway" type="number" value="1.1" step="0.01" />
+
+    <label>Threshold (เช่น 2.5)</label>
+    <input id="threshold" type="number" value="2.5" step="0.1" />
+
+    <button onclick="calculate()">คำนวณความน่าจะเป็น</button>
+
+    <div id="result" class="result" style="display:none"></div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
